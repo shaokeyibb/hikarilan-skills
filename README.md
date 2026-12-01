@@ -33,6 +33,7 @@ Add `-g` to install for your user rather than for the current project.
 | [`repo-audit-loop`](skills/repo-audit-loop/) | Audits a whole repository, or a batch of finished work, in rounds until one finds nothing. It keeps a coverage ledger and a defect ledger throughout. |
 | [`site-annotated-gates`](skills/site-annotated-gates/) | Enforces architectural rules with static checks. Each exception is annotated at its code site, and the check fails on stale annotations too. Includes a standard-library implementation. |
 | [`structural-fix`](skills/structural-fix/) | Fixes a defect so that its whole class goes away, not just the instance that was reported. |
+| [`two-rounds-then-rethink`](skills/two-rounds-then-rethink/) | Runs implement → review → fix with a stopping rule: when a second fix round still draws serious findings, it stops patching and changes the structure so the property holds by construction. |
 
 ## License
 

@@ -33,6 +33,7 @@ npx skills add shaokeyibb/hikarilan-skills --skill structural-fix
 | [`repo-audit-loop`](skills/repo-audit-loop/) | 审计整个仓库或一批已完成的工作，一轮接一轮，直到某一轮什么都没找到。全程维护覆盖台账和缺陷台账。 |
 | [`site-annotated-gates`](skills/site-annotated-gates/) | 用静态检查守住架构规则。每个例外都在代码现场标注，过期的标注同样报失败。附只用标准库的实现。 |
 | [`structural-fix`](skills/structural-fix/) | 修复缺陷时让这一类问题整体消失，而不只修被报告的那一个实例。 |
+| [`two-rounds-then-rethink`](skills/two-rounds-then-rethink/) | 带停止规则的「实现 → 复核 → 修复」循环：修了两轮复核仍报严重问题时，停止打补丁，换成让性质由构造保证的结构。 |
 
 ## 许可
 
